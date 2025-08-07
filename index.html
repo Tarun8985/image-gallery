@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <center> <h1>IMAGE GALLERY</h1></center><hr>
+  <input type="file" id="upload" multiple accept="image/*">
+  <div class="gallery" id="gallery"></div>
+
+  <div class="modal" id="modal">
+    <button class="modal-btn modal-prev" onclick="showPrev()">❮</button>
+    <img id="modalImage" src="" alt="">
+    <button class="modal-btn modal-next" onclick="showNext()">❯</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
